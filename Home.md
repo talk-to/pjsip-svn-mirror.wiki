@@ -7,12 +7,12 @@ Use git-svn
 
 To update
 ---------
-git svn fetch
 
 In branch trunk,
 
-   git merge svn/trunk
-   ./create-branches.sh
+    git svn fetch
+    git merge svn/trunk
+    ./create-branches.sh
 
 Push the updates
 
